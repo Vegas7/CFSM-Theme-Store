@@ -357,6 +357,20 @@
       "stars": 4
     },
     {
+      "id": "padoru-nero-christmas",
+      "title": "Padoru Nero Christmas",
+      "cover": "https://raw.githubusercontent.com/GalaxyEquality/padoru-nero-christmas-theme/main/preview.png",
+      "tags": ["Christmas", "Anime", "Nero", "Snow"],
+      "description": {
+        "zh-CN": "Padoru 尼禄圣诞主题：圣诞树、彩灯、礼物与飘雪，尼禄在树旁转圈陪你看服务器。含三网延迟/丢包色块条、详情页图表与深浅色模式。同人二创，非商用。",
+        "en": "Padoru Nero Christmas theme: a lit Christmas tree, gifts and falling snow, with Nero spinning beside your servers. Per-carrier latency/loss block bars, detail charts, dark/light modes. Fan art, non-commercial."
+      },
+      "url": "https://github.com/GalaxyEquality/padoru-nero-christmas-theme",
+      "branch": "dist",
+      "author": "GalaxyEquality",
+      "stars": 0
+    },
+    {
       "id": "dragonboll",
       "title": "DragonBoll",
       "cover": "https://raw.githubusercontent.com/cloud-mk/CFSM-Theme-DragonBoll/main/docs/cover.png",
@@ -371,7 +385,8 @@
       },
       "url": "https://github.com/cloud-mk/CFSM-Theme-DragonBoll",
       "branch": "dist",
-      "author": "cloud-mk"
+      "author": "cloud-mk",
+      "stars": 0
     }
   ]
 }
